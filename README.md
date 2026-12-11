@@ -1,6 +1,7 @@
-# WideDock
+# U always wanted to have a big dock? BIG DOCK :
 
 A macOS Dock replacement that uses the full width of your screen, so icons get as big as they can.
+<img width="3456" height="2234" alt="image" src="https://github.com/user-attachments/assets/67a0e9ef-b1b7-458b-8a06-b68f45341880" />
 
 The system Dock caps icons at 128 px, keeps side margins and shrinks to fit. WideDock solves for the largest icon size that spans the whole screen, and grows or shrinks every icon as apps open and close.
 
